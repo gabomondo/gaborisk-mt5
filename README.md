@@ -10,11 +10,11 @@ Hermano del [GaboRisk Panel para NinjaTrader 8](https://github.com/gabomondo/gab
 
 👉 **[gabomondo.com/gaborisk-mt5](https://gabomondo.com/gaborisk-mt5/)** — ahí está el video, el manual en PDF y las instrucciones de instalación.
 
-O directo desde este repo: [Releases](https://github.com/gabomondo/gaborisk-mt5/releases) → `GaboRiskMT5.mq5`.
+O directo desde este repo: [Releases](https://github.com/gabomondo/gaborisk-mt5/releases) → `GaboRiskMT5.ex5` (ya compilado, listo para usar) y `GaboRiskMT5.mq5` (código fuente).
 
 ## Qué incluye
 
-- `GaboRiskMT5.mq5` — un solo EA que trae el panel, las líneas arrastrables y las zonas roja y verde. No hay indicador aparte.
+- `GaboRiskMT5.mq5` — el código fuente del EA: panel, líneas arrastrables y zonas roja y verde en un solo archivo. No hay indicador aparte. El `.ex5` ya compilado está en los [Releases](https://github.com/gabomondo/gaborisk-mt5/releases).
 - `manual-gaborisk-mt5.pdf` — el manual, campo por campo.
 
 ## Qué hace
@@ -28,12 +28,16 @@ O directo desde este repo: [Releases](https://github.com/gabomondo/gaborisk-mt5/
 
 ## Instalación
 
-1. Descargá `GaboRiskMT5.mq5` del último [Release](https://github.com/gabomondo/gaborisk-mt5/releases).
-2. En MetaTrader 5: `Archivo > Abrir carpeta de datos`, entrá a `MQL5\Experts` y copiá el archivo ahí.
-3. Abrí el MetaEditor (`F4`), abrí el archivo y compilalo con `F7`. Tiene que decir 0 errores.
-4. Volvé a MetaTrader, arrastrá `GaboRiskMT5` desde el Navegador al gráfico del activo, con el botón **Algo Trading** activado y "Permitir trading algorítmico" tildado en las propiedades del EA.
+**Opción recomendada (ya compilado):**
 
-Un EA por gráfico; usa el símbolo del gráfico donde lo ponés. Si recompilás, sacá el EA del gráfico y volvelo a arrastrar: MetaTrader no lo recarga solo.
+1. Descargá `GaboRiskMT5.ex5` del último [Release](https://github.com/gabomondo/gaborisk-mt5/releases).
+2. En MetaTrader 5: `Archivo > Abrir carpeta de datos`, entrá a `MQL5\Experts` y pegá el archivo ahí.
+3. En el Navegador, clic derecho sobre *Asesores Expertos* > *Actualizar* (si no aparece `GaboRiskMT5`).
+4. Arrastrá `GaboRiskMT5` al gráfico del activo, con el botón **Algo Trading** activado y "Permitir trading algorítmico" tildado en las propiedades del EA.
+
+**Desde el código fuente:** si querés ver el código, o tu MetaTrader no carga el `.ex5`, copiá `GaboRiskMT5.mq5` a `MQL5\Experts`, abrilo en el MetaEditor (`F4`) y compilalo con `F7`. Tiene que decir 0 errores.
+
+Un EA por gráfico; usa el símbolo del gráfico donde lo ponés. Para actualizar, pegá el archivo nuevo encima, sacá el EA del gráfico y volvelo a arrastrar: MetaTrader no lo recarga solo.
 
 Detalle completo en el manual (PDF).
 
